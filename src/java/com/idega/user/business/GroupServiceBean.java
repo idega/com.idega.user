@@ -13,8 +13,6 @@ import java.util.logging.Level;
 import javax.ejb.FinderException;
 import javax.faces.component.UIComponent;
 
-import org.hsqldb.lib.StringUtil;
-
 import com.idega.builder.bean.AdvancedProperty;
 import com.idega.builder.business.BuilderLogic;
 import com.idega.business.IBOLookup;
@@ -50,6 +48,7 @@ import com.idega.util.CoreUtil;
 import com.idega.util.IWTimestamp;
 import com.idega.util.ListUtil;
 import com.idega.util.StringHandler;
+import com.idega.util.StringUtil;
 import com.idega.util.expression.ELUtil;
 import com.idega.webface.WFUtil;
 
