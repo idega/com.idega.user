@@ -1076,25 +1076,7 @@ public class GroupServiceBean extends IBOSessionBean implements GroupService {
     @Override
 	public AdvancedProperty getFelixLogin(IWContext iwc) {
     	IWMainApplicationSettings settings = iwc.getApplicationSettings();
-    	AdvancedProperty login = new AdvancedProperty(settings.getProperty("remote_felix_login", "martha"), settings.getProperty("remote_felix_pswd", "060455"));
-
-//    	try {
-//	    	if (!iwc.isLoggedOn())
-//	    		return login;
-//
-//	    	LoginTable loginTable = LoginDBHandler.getUserLogin(iwc.getCurrentUser());
-//	    	if (loginTable == null)
-//	    		return login;
-//
-//	    	if ("laddi".equals(loginTable.getUserLogin())) {
-//	    		login.setId("laddi");
-//	    		login.setValue("laddi");
-//	    	}
-//    	} catch (Exception e) {
-//    		getLogger().log(Level.WARNING, "Error getting login", e);
-//    	}
-
-    	return login;
+    	return new AdvancedProperty(settings.getProperty("remote_felix_login"), settings.getProperty("remote_felix_pswd"));
     }
 
 	@Override
